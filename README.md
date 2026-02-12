@@ -27,7 +27,7 @@ This project demonstrates basic Git and GitHub operations including:
 ---
 
 ### Commit History
-![Commit History](commit-history.png)
+![Commit History](commit-history.png.png)
 
 ### Pull Request
-![Pull Request](pullrequest.png)
+![Pull Request](pullrequest.png.png)
